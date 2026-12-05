@@ -7,7 +7,7 @@ public class Q21 {
 
         try {
             FileInputStream fis = new FileInputStream("input.txt");
-            FileOutputStream fos = new FileOutputStream("Otuput.txt");
+            FileOutputStream fos = new FileOutputStream("Output.txt");
 
             int data;
 
